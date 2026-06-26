@@ -35,8 +35,12 @@ export default function myPlugin() {
           // htmlparser2 seems to have trouble parsing multiline comments, so
           // replace all newlines with spaces.  Below, runs of multiple spaces
           // will be coalecsed.
-          const template = node.template?.getText().slice(1, -1)
+          let template = node.template?.getText().slice(1, -1)
                   .replaceAll('\n', ' ')
+
+          // Replaced escaped backticks with just a backtick.
+          template = template.replaceAll('\\`', '`')
+
           if (!template) {
             if (context.dev) {
               console.log(`${filename}: An html template is empty.`)
