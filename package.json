@@ -1,6 +1,6 @@
 {
   "name": "@rogerta/cem-plugin-litelement-parts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A plugin for @custom-elements-manifest/analyzer that maps CSS Parts in Lit-based web components to the 'cssParts' property of the Custom Elements Manifests without requiring JSDoc tags.",
   "type": "module",
   "main": "index.js",
